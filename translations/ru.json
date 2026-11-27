@@ -1,0 +1,26 @@
+{
+  "_meta": {
+    "name": "Русский"
+  },
+  "screen": {
+    "bike_title": "Bosch eBike",
+    "odometer_label": "Пробег",
+    "last_seen_label": "Последняя связь",
+    "connected": "Подключён",
+    "disconnected": "Не в сети",
+    "charging": "Заряжается",
+    "not_charging": "Не заряжается",
+    "not_available": "—"
+  },
+  "app": {
+    "name": "Bosch eBike",
+    "summary": "Датчики Bosch eBike из Home Assistant.",
+    "tile_name": "Состояние велосипеда",
+    "tile_example": "Заряд, пробег и подключение",
+    "soc": "Датчик заряда аккумулятора",
+    "odometer": "Датчик пробега",
+    "connected": "Датчик подключения велосипеда",
+    "charging": "Датчик подключения зарядного устройства",
+    "last_seen": "Датчик последнего обнаружения"
+  }
+}

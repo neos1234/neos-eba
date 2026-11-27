@@ -1,0 +1,1 @@
+# Changelog\n\n## 0.1.0\n- First beta: battery, odometer, connection, charging and last-seen values.\n

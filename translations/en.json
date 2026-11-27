@@ -1,0 +1,26 @@
+{
+  "_meta": {
+    "name": "English"
+  },
+  "screen": {
+    "bike_title": "Bosch eBike",
+    "odometer_label": "Distance",
+    "last_seen_label": "Last seen",
+    "connected": "Connected",
+    "disconnected": "Offline",
+    "charging": "Charging",
+    "not_charging": "Not charging",
+    "not_available": "—"
+  },
+  "app": {
+    "name": "Bosch eBike",
+    "summary": "Shows Bosch eBike sensors from Home Assistant.",
+    "tile_name": "Bike status",
+    "tile_example": "Battery, distance and connection",
+    "soc": "Battery SoC sensor",
+    "odometer": "Odometer sensor",
+    "connected": "Bike connected sensor",
+    "charging": "Charger connected sensor",
+    "last_seen": "Last seen sensor"
+  }
+}

@@ -1,0 +1,25 @@
+id: bosch_ebike
+version: 0.1.0
+api: "0.15"
+icon: bike
+maintainer: your-github-name
+license: MIT
+stage: beta
+topics: [travel, tech]
+requires:
+  esphome: 2026.6.2
+boards: any
+flash_kb: 4
+tiles:
+  - id: bike_status
+    name: tile_name
+    icon: bike
+    sizes: { min: 2x1, max: 2x1 }
+    memory: 700
+    example: tile_example
+    options:
+      - { id: soc, kind: entity, domains: [sensor], attributes: [unit_of_measurement], label: soc }
+      - { id: odometer, kind: entity, domains: [sensor], attributes: [unit_of_measurement], label: odometer }
+      - { id: connected, kind: entity, domains: [binary_sensor], label: connected }
+      - { id: charging, kind: entity, domains: [binary_sensor], label: charging }
+      - { id: last_seen, kind: entity, domains: [sensor], label: last_seen }
